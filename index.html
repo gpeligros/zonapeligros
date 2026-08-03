@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZonaPeligros Tech — Consultoría en datos, BI e IA | Madrid</title>
+<meta name="description" content="Consultoría tecnológica independiente en Madrid especializada en datos, inteligencia artificial y Business Intelligence. Más de 15 años de experiencia en banca y fintech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rojo:#ff0000;
+  --rojo-claro:#ff8282;
+  --rojo-oscuro:#bb0000;
+  --negro:#000000;
+  --gris-oscuro:#1a1919;
+  --granate:#2a0c0c;
+  --texto-sec:#a0a0a0;
+  --texto-terc:#646464;
+  --blanco:#ffffff;
+  --borde:#373737;
+  --max:1140px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Roboto',sans-serif;
+  background:var(--negro);
+  color:var(--blanco);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.serif{font-family:'Roboto Slab',serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.acento{color:var(--rojo)}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(10,10,10,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--borde);
+}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Roboto Slab',serif;font-size:21px;font-weight:700;letter-spacing:-.5px}
+.logo span{color:var(--rojo)}
+.nav-links{display:flex;gap:30px;font-size:14px;font-weight:500}
+.nav-links a{color:var(--texto-sec);transition:color .2s}
+.nav-links a:hover{color:var(--rojo)}
+.nav-cta{
+  background:var(--rojo);color:#fff;padding:9px 20px;border-radius:3px;
+  font-size:14px;font-weight:700;transition:background .2s;
+}
+.nav-cta:hover{background:var(--rojo-oscuro)}
+.burger{display:none;font-size:26px;background:none;border:0;color:#fff;cursor:pointer}
+
+/* HERO */
+header{
+  min-height:100vh;display:flex;align-items:center;text-align:center;
+  background:
+    radial-gradient(ellipse at 50% 45%, var(--granate) 0%, #140808 45%, var(--negro) 100%);
+  border-bottom:3px solid var(--rojo);
+  padding:120px 0 80px;
+}
+header h1{font-size:clamp(46px,9vw,101px);font-weight:700;line-height:1.02;letter-spacing:-2px}
+.hero-sub{
+  font-size:clamp(16px,2.2vw,21px);color:var(--texto-terc);
+  font-weight:500;margin-top:22px;letter-spacing:.5px;
+}
+.hero-claim{
+  font-size:clamp(17px,2.4vw,23px);font-weight:700;margin-top:10px;
+  max-width:720px;margin-left:auto;margin-right:auto;
+}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:38px}
+.btn{
+  display:inline-block;padding:14px 32px;border-radius:3px;
+  font-size:15px;font-weight:700;transition:all .2s;cursor:pointer;
+}
+.btn-primario{background:var(--rojo);color:#fff}
+.btn-primario:hover{background:var(--rojo-oscuro);transform:translateY(-2px)}
+.btn-secundario{border:2px solid var(--rojo);color:var(--rojo)}
+.btn-secundario:hover{background:var(--rojo);color:#fff}
+
+/* SECCIONES */
+section{padding:96px 0}
+.sec-titulo{
+  font-size:clamp(32px,5vw,46px);font-weight:700;text-align:center;
+  margin-bottom:14px;letter-spacing:-1px;
+}
+.sec-intro{
+  text-align:center;color:var(--texto-sec);max-width:680px;
+  margin:0 auto 56px;font-size:17px;
+}
+.fondo-alt{background:linear-gradient(180deg,var(--gris-oscuro) 0%,#120a0a 100%)}
+.fondo-granate{background:radial-gradient(ellipse at 50% 0%, var(--granate) 0%, var(--negro) 70%)}
+
+/* GRIDS */
+.grid{display:grid;gap:26px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+
+.card{
+  background:var(--gris-oscuro);border:1px solid var(--borde);
+  border-radius:4px;padding:32px 28px;transition:all .25s;
+}
+.card:hover{border-color:var(--rojo);transform:translateY(-4px)}
+.card .num{
+  font-family:'Roboto Slab',serif;font-size:13px;font-weight:700;
+  color:var(--rojo);letter-spacing:2px;
+}
+.card h3{font-size:21px;font-weight:700;margin:10px 0 12px}
+.card p{color:var(--texto-sec);font-size:15px}
+
+/* SOBRE MI */
+.sobre{display:grid;grid-template-columns:1.55fr .45fr;gap:56px;align-items:start}
+.sobre-txt p{color:var(--texto-sec);font-size:16px;margin-bottom:18px}
+.sobre-txt strong{color:var(--blanco);font-weight:500}
+.datos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.dato{background:var(--gris-oscuro);border-left:3px solid var(--rojo);padding:18px 20px}
+.dato .cifra{font-family:'Roboto Slab',serif;font-size:30px;font-weight:700;line-height:1.1}
+.dato .txt{font-size:13px;color:var(--texto-terc);text-transform:uppercase;letter-spacing:1px}
+.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+.skill{
+  border:1px solid var(--borde);border-radius:3px;padding:7px 14px;
+  font-size:13px;color:var(--texto-sec);
+}
+.col-lateral{position:sticky;top:100px}
+.retrato{
+  width:100%;max-width:230px;aspect-ratio:1/1;
+  background:linear-gradient(160deg,var(--granate),var(--negro));
+  border:1px solid var(--borde);border-radius:50%;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--texto-terc);font-size:12px;text-align:center;padding:16px;
+}
+.retrato img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.tarjeta-cv{
+  max-width:230px;margin-top:24px;background:var(--gris-oscuro);
+  border:1px solid var(--borde);border-radius:4px;padding:20px;text-align:center;
+}
+.tarjeta-cv .btn{width:100%;font-size:14px;padding:11px 0}
+.tarjeta-cv small{display:block;color:var(--texto-terc);font-size:12px;margin-top:10px}
+.qr{width:110px;height:110px;margin:14px auto 0;border:1px solid var(--borde);
+  display:flex;align-items:center;justify-content:center;color:var(--texto-terc);font-size:11px}
+
+/* CASO */
+.caso{
+  background:var(--gris-oscuro);border:1px solid var(--borde);
+  border-top:4px solid var(--rojo);border-radius:4px;padding:44px 40px;
+}
+.caso-etiqueta{
+  display:inline-block;background:rgba(255,0,0,.12);color:var(--rojo);
+  font-size:12px;font-weight:700;letter-spacing:1.5px;
+  padding:6px 14px;border-radius:3px;margin-bottom:18px;
+}
+.caso h3{font-size:28px;margin-bottom:22px}
+.caso-pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;margin-top:28px}
+.paso h4{font-size:13px;letter-spacing:1.5px;color:var(--rojo);margin-bottom:8px;font-family:'Roboto',sans-serif}
+.paso p{font-size:15px;color:var(--texto-sec)}
+
+/* PERSONALES */
+.separador-personal{
+  border-top:1px solid var(--borde);
+  text-align:center;padding-top:14px;
+}
+.etiqueta-personal{
+  display:inline-block;border:1px solid var(--borde);color:var(--texto-terc);
+  font-size:12px;letter-spacing:2px;padding:6px 16px;border-radius:3px;
+  text-transform:uppercase;margin-bottom:18px;
+}
+.proy-card{
+  background:var(--negro);border:1px solid var(--borde);border-radius:4px;
+  overflow:hidden;transition:all .25s;
+}
+.proy-card:hover{border-color:var(--rojo);transform:translateY(-4px)}
+.proy-img{
+  aspect-ratio:16/10;background:linear-gradient(140deg,#241010,#0d0808);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--texto-terc);font-size:13px;border-bottom:1px solid var(--borde);
+}
+.proy-body{padding:24px}
+.proy-body h3{font-size:19px;margin-bottom:10px}
+.proy-body p{font-size:14px;color:var(--texto-sec);margin-bottom:16px}
+.ver{color:var(--rojo);font-size:14px;font-weight:700}
+.ver:hover{color:var(--rojo-claro)}
+.ver-off{color:var(--texto-terc);font-size:14px;font-style:italic}
+.estado{
+  display:inline-block;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;
+  padding:4px 10px;border-radius:3px;margin-bottom:12px;font-weight:700;
+}
+.estado.vivo{background:rgba(255,0,0,.14);color:var(--rojo-claro)}
+.estado.obra{border:1px solid var(--borde);color:var(--texto-terc)}
+
+/* CONTACTO */
+.contacto{max-width:640px;margin:0 auto}
+.campo{margin-bottom:20px}
+.campo label{display:block;font-size:14px;font-weight:500;margin-bottom:7px}
+.campo input,.campo textarea{
+  width:100%;background:var(--negro);border:1px solid var(--borde);
+  border-radius:3px;padding:13px 15px;color:#fff;font-family:inherit;font-size:15px;
+}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--rojo)}
+.campo textarea{min-height:140px;resize:vertical}
+.campo select{
+  width:100%;background:var(--negro);border:1px solid var(--borde);
+  border-radius:3px;padding:13px 15px;color:#fff;font-family:inherit;font-size:15px;
+}
+.campo select:focus{outline:none;border-color:var(--rojo)}
+.consentimiento{display:flex;gap:11px;align-items:flex-start;margin:24px 0}
+.consentimiento input{margin-top:4px;accent-color:var(--rojo);width:17px;height:17px;flex-shrink:0}
+.consentimiento label{font-size:13px;color:var(--texto-sec);line-height:1.6}
+.consentimiento a{color:var(--rojo);text-decoration:underline}
+.contacto .btn{width:100%;border:0;font-family:inherit}
+.legal-links{margin-top:14px;font-size:13px}
+.legal-links a{color:var(--texto-terc);margin:0 9px}
+.legal-links a:hover{color:var(--rojo)}
+
+/* FOOTER */
+footer{
+  background:var(--gris-oscuro);border-top:1px solid var(--borde);
+  padding:44px 0;text-align:center;
+}
+.redes{display:flex;gap:22px;justify-content:center;margin-bottom:20px}
+.redes a{
+  width:42px;height:42px;border:1px solid var(--borde);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--texto-sec);font-size:14px;font-weight:700;transition:all .2s;
+}
+.redes a:hover{border-color:var(--rojo);color:var(--rojo)}
+footer p{color:var(--texto-terc);font-size:13px}
+
+@media(max-width:860px){
+  .sobre{grid-template-columns:1fr}
+  .col-lateral{position:static;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:center}
+  .retrato{max-width:190px}
+  .tarjeta-cv{margin-top:0}
+  .nav-links{display:none}
+  .burger{display:block}
+  section{padding:64px 0}
+  .caso{padding:32px 24px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">Zona<span>Peligros</span> Tech</a>
+    <div class="nav-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre">Sobre mí</a>
+      <a href="#caso">Caso práctico</a>
+      <a href="#personales">Proyectos</a>
+    </div>
+    <a href="#contacto" class="nav-cta">Hablemos</a>
+    <button class="burger" aria-label="Menú">&#9776;</button>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Zona<span class="acento">Peligros</span></h1>
+    <p class="hero-sub">Consultoría en datos, BI e inteligencia artificial · Madrid</p>
+    <p class="hero-claim">Convierto los datos de tu negocio en decisiones que puedes defender.</p>
+    <div class="hero-btns">
+      <a href="#servicios" class="btn btn-primario">Ver servicios</a>
+      <a href="#caso" class="btn btn-secundario">Ver un caso real</a>
+    </div>
+  </div>
+</header>
+
+<section id="servicios" class="fondo-alt">
+  <div class="wrap">
+    <h2 class="sec-titulo">Qué <span class="acento">hago</span></h2>
+    <p class="sec-intro">Quince años traduciendo necesidades de negocio en soluciones técnicas que funcionan en producción, no solo en la pizarra.</p>
+    <div class="grid g3">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>Business Intelligence</h3>
+        <p>Diseño e implementación de cuadros de mando en Power BI, Tableau o a medida. Del dato crudo al informe que se usa de verdad.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>Análisis y gestión de datos</h3>
+        <p>SQL, modelado, procesos ETL, limpieza y calidad del dato. Si los números no cuadran, el problema suele estar aquí.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Soluciones de IA</h3>
+        <p>Integración de modelos de lenguaje, automatización de procesos y agentes aplicados a tareas reales de negocio.</p>
+      </div>
+      <div class="card">
+        <div class="num">04</div>
+        <h3>Consultoría funcional TI</h3>
+        <p>Análisis funcional y puente entre negocio y tecnología. Experiencia específica en banca, fintech y sistemas transaccionales.</p>
+      </div>
+      <div class="card">
+        <div class="num">05</div>
+        <h3>Formación y docencia técnica</h3>
+        <p>Cursos, talleres y formación en datos, BI e IA para equipos y empresas. Diseño el programa, el material y los ejercicios, y lo adapto al nivel real de quien tengo delante. Formación para el empleo y formación interna.</p>
+      </div>
+      <div class="card">
+        <div class="num">06</div>
+        <h3>Desarrollo y gestión web</h3>
+        <p>Webs y aplicaciones de datos a medida, y también gestión del sitio que ya tienes: mantenimiento, WordPress, contenidos, rendimiento y SEO técnico. Next.js, Supabase, Python.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap">
+    <div class="sobre">
+      <div class="sobre-txt">
+        <h2 class="sec-titulo" style="text-align:left;margin-bottom:26px">Sobre <span class="acento">mí</span></h2>
+        <p><strong>Soy David González Peligros, analista funcional senior.</strong> He pasado más de quince años en banca y sistemas críticos haciendo de puente entre quien tiene el problema de negocio y quien escribe el código.</p>
+        <p>Coordiné el ciclo de vida de cambios sobre plataformas de pagos en <strong>Redsys</strong>, donde un despliegue mal evaluado se nota en toda España. Después, siete años en <strong>Santander</strong>: análisis de procesos financieros, cuadros de mando ejecutivos en Power BI y trabajo funcional sobre confirming y factoring.</p>
+        <p>Ahora aplico esa experiencia como consultor independiente, sumándole analítica de datos e inteligencia artificial. También <strong>formo a equipos</strong>: explicar bien algo técnico a quien no lo es resulta ser el mismo trabajo que llevo quince años haciendo entre negocio y tecnología.</p>
+        <div class="datos">
+          <div class="dato"><div class="cifra">15+</div><div class="txt">Años en banca y fintech</div></div>
+          <div class="dato"><div class="cifra">Madrid</div><div class="txt">Presencial, híbrido o remoto</div></div>
+        </div>
+        <div class="skills">
+          <span class="skill">Análisis funcional</span><span class="skill">SQL</span><span class="skill">Power BI</span>
+          <span class="skill">Python</span><span class="skill">PySpark</span><span class="skill">Databricks</span>
+          <span class="skill">ETL y calidad del dato</span><span class="skill">LLMs</span><span class="skill">Next.js</span>
+          <span class="skill">Supabase</span><span class="skill">WordPress</span><span class="skill">Jira · Confluence</span>
+          <span class="skill">ITIL</span><span class="skill">Agile</span><span class="skill">UAT</span>
+        </div>
+        <p style="margin-top:26px;font-size:14px;color:var(--texto-terc)">
+          Máster en IA Developer y Habilitación para la Docencia (SSCE0110), ambos en curso.
+        </p>
+      </div>
+      <div class="col-lateral">
+        <div class="retrato"><img src="assets/foto-david.jpg" alt="David González Peligros, analista funcional senior en Madrid"></div>
+        <div class="tarjeta-cv">
+          <a href="assets/cv-david-gonzalez-peligros-2026.pdf" class="btn btn-secundario" download>Descargar CV (PDF)</a>
+          <small>Actualizado en 2026</small>
+          <a href="https://www.linkedin.com/in/gpeligros" class="btn btn-secundario" style="margin-top:10px" target="_blank" rel="noopener">Ver LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="caso" class="fondo-granate">
+  <div class="wrap">
+    <h2 class="sec-titulo">Un caso <span class="acento">real</span></h2>
+    <p class="sec-intro">Porque «tengo experiencia en calidad del dato» no dice nada. Esto sí.</p>
+    <div class="caso">
+      <span class="caso-etiqueta">CALIDAD DEL DATO</span>
+      <h3>Reclasificación de un catálogo de producto con categorías corruptas</h3>
+      <div class="caso-pasos">
+        <div class="paso">
+          <h4>EL PROBLEMA</h4>
+          <p>En un comparador de precios de supermercados, miles de productos de un proveedor llegaban con las categorías mal asignadas. El comparador mostraba resultados sin sentido y el buscador era inservible.</p>
+        </div>
+        <div class="paso">
+          <h4>EL ENFOQUE</h4>
+          <p>Analicé la estructura real de los nombres de producto para encontrar patrones aprovechables, en lugar de reclasificar a mano. Varias rondas de scripts SQL con <em>pattern matching</em>, validando el resultado de cada ronda antes de lanzar la siguiente.</p>
+        </div>
+        <div class="paso">
+          <h4>EL RESULTADO</h4>
+          <p>Catálogo reclasificado sin intervención manual y con un proceso repetible: cuando el proveedor vuelva a mandar datos sucios, la corrección se relanza sola.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="personales" class="fondo-alt">
+  <div class="wrap">
+    <div class="separador-personal">
+      <span class="etiqueta-personal">Al margen del trabajo</span>
+    </div>
+    <h2 class="sec-titulo">Proyectos <span class="acento">personales</span></h2>
+    <p class="sec-intro">Cosas que construyo por gusto. Aquí es donde pruebo tecnología nueva antes de proponérsela a nadie.</p>
+    <div class="grid g3">
+      <div class="proy-card">
+        <div class="proy-img">imagen de Mi Mejor Cesta</div>
+        <div class="proy-body">
+          <span class="estado vivo">En línea</span>
+          <h3>Mi Mejor Cesta</h3>
+          <p>Comparador de precios de supermercados españoles. Es el proyecto del que sale el caso práctico de arriba: catálogos de miles de productos con datos sucios que hay que normalizar cada día. Next.js, Supabase y Vercel.</p>
+          <a href="https://mi-mejor-cesta.vercel.app/" class="ver" target="_blank" rel="noopener">Ver proyecto &rarr;</a>
+        </div>
+      </div>
+      <div class="proy-card">
+        <div class="proy-img">Point2Point_3.png</div>
+        <div class="proy-body">
+          <span class="estado vivo">Prototipo</span>
+          <h3>Point2Point</h3>
+          <p>Juego educativo de unir puntos numerados para revelar una figura. Prototipo funcional montado para validar la mecánica antes de construir la versión definitiva.</p>
+          <a href="https://mystery-dot-decoder.lovable.app/" class="ver" target="_blank" rel="noopener">Probar el prototipo &rarr;</a>
+        </div>
+      </div>
+      <div class="proy-card">
+        <div class="proy-img">Rutas.jpg</div>
+        <div class="proy-body">
+          <span class="estado obra">En construcción</span>
+          <h3>Rutas de España</h3>
+          <p>Portal de rutas de senderismo, moto, coche y bici. Más de 1.200 rutas migrando desde WordPress a Next.js, con mapas interactivos sobre Supabase y Leaflet.</p>
+          <span class="ver-off">Disponible próximamente</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <h2 class="sec-titulo">Hablemos</h2>
+    <p class="sec-intro">Cuéntame qué necesitas y te digo con franqueza si puedo ayudarte y cómo.</p>
+    <form class="contacto" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="PEGA-AQUI-TU-ACCESS-KEY-DE-WEB3FORMS">
+      <input type="hidden" name="subject" value="Nuevo contacto desde zonapeligros.com">
+      <input type="hidden" name="from_name" value="Web ZonaPeligros Tech">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="campo"><label for="n">Tu nombre</label><input id="n" name="nombre" type="text" required></div>
+      <div class="campo"><label for="e">Tu correo electrónico</label><input id="e" name="email" type="email" required></div>
+      <div class="campo">
+        <label for="a">¿Qué necesitas?</label>
+        <select id="a" name="necesidad">
+          <option>Un cuadro de mando o informes</option>
+          <option>Análisis o limpieza de datos</option>
+          <option>Automatización con IA</option>
+          <option>Formación para mi equipo</option>
+          <option>Una web o mantenimiento de la que tengo</option>
+          <option>Otra cosa</option>
+        </select>
+      </div>
+      <div class="campo"><label for="m">Cuéntame tu caso</label><textarea id="m" name="mensaje"></textarea></div>
+
+      <div class="consentimiento">
+        <input id="rgpd" name="consentimiento" type="checkbox" value="si" required>
+        <label for="rgpd">He leído y acepto la <a href="privacidad.html">política de privacidad</a>. Acepto que se traten mis datos para responder a esta consulta.</label>
+      </div>
+
+      <button type="submit" class="btn btn-primario">Enviar mensaje</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="redes">
+      <a href="https://www.linkedin.com/in/gpeligros" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+      <a href="mailto:gpeligros@gmail.com" aria-label="Correo">@</a>
+    </div>
+    <p>ZonaPeligros Tech — Consultoría en datos, BI e IA · Madrid</p>
+    <div class="legal-links">
+      <a href="aviso-legal.html">Aviso legal</a>
+      <a href="privacidad.html">Política de privacidad</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Vercel
+.vercel
+
+# Dependencias (por si algun dia hay build)
+node_modules/
+
+# Nada personal en este repositorio.
+# La estrategia de carrera, notas de empleo y borradores viven en
+# C:\dev\marca-personal y no deben llegar aqui nunca.
+_borradores/
+*.local
+.env
+.env.*
