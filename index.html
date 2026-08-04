@@ -178,7 +178,9 @@ section{padding:96px 0}
   aspect-ratio:16/10;background:linear-gradient(140deg,#241010,#0d0808);
   display:flex;align-items:center;justify-content:center;
   color:var(--texto-terc);font-size:13px;border-bottom:1px solid var(--borde);
+  overflow:hidden;
 }
+.proy-img img{width:100%;height:100%;object-fit:contain;display:block}
 .proy-body{padding:24px}
 .proy-body h3{font-size:19px;margin-bottom:10px}
 .proy-body p{font-size:14px;color:var(--texto-sec);margin-bottom:16px}
@@ -378,7 +380,12 @@ footer p{color:var(--texto-terc);font-size:13px}
     <p class="sec-intro">Cosas que construyo por gusto. Aquí es donde pruebo tecnología nueva antes de proponérsela a nadie.</p>
     <div class="grid g3">
       <div class="proy-card">
-        <div class="proy-img">imagen de Mi Mejor Cesta</div>
+        <div class="proy-img">
+          <picture>
+            <source srcset="assets/proyecto-mi-mejor-cesta.webp" type="image/webp">
+            <img src="assets/proyecto-mi-mejor-cesta.jpg" alt="Mi Mejor Cesta: comparador de precios de supermercados" width="800" height="500" loading="lazy">
+          </picture>
+        </div>
         <div class="proy-body">
           <span class="estado vivo">En línea</span>
           <h3>Mi Mejor Cesta</h3>
@@ -387,7 +394,12 @@ footer p{color:var(--texto-terc);font-size:13px}
         </div>
       </div>
       <div class="proy-card">
-        <div class="proy-img">Point2Point_3.png</div>
+        <div class="proy-img">
+          <picture>
+            <source srcset="assets/proyecto-point2point.webp" type="image/webp">
+            <img src="assets/proyecto-point2point.jpg" alt="Pantalla de Point2Point: un oso dibujado uniendo puntos numerados en una tableta" width="800" height="589" loading="lazy">
+          </picture>
+        </div>
         <div class="proy-body">
           <span class="estado vivo">Prototipo</span>
           <h3>Point2Point</h3>
@@ -396,7 +408,12 @@ footer p{color:var(--texto-terc);font-size:13px}
         </div>
       </div>
       <div class="proy-card">
-        <div class="proy-img">Rutas.jpg</div>
+        <div class="proy-img">
+          <picture>
+            <source srcset="assets/proyecto-rutas-espana.webp" type="image/webp">
+            <img src="assets/proyecto-rutas-espana.jpg" alt="Ilustración de Rutas de España: recorridos a pie, en bici, en moto y en coche" width="800" height="600" loading="lazy">
+          </picture>
+        </div>
         <div class="proy-body">
           <span class="estado obra">En construcción</span>
           <h3>Rutas de España</h3>

@@ -15,6 +15,15 @@ desktop.ini
 # Dependencias (por si algun dia hay build)
 node_modules/
 
+# Originales de imagenes sin optimizar.
+# La web sirve las versiones ligeras (assets/proyecto-*.webp y .jpg).
+# Estos originales pesan de mas y no deben publicarse.
+# Copia de seguridad en:
+#   C:\dev\marca-personal\__TEMP_REVISAR_BORRAR\originales-imagenes-web
+assets/Point2Point.png
+assets/rutasespaña.jpg
+assets/mi-mejor-cesta.png
+
 # Nada personal en este repositorio.
 # La estrategia de carrera, notas de empleo y borradores viven en
 # C:\dev\marca-personal y no deben llegar aqui nunca.
