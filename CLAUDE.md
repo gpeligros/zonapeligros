@@ -98,7 +98,7 @@ más daño que no tener el enlace. Estado actual:
 |---|---|---|
 | Mi Mejor Cesta | En línea | `https://mi-mejor-cesta.vercel.app/` |
 | Point2Point | Prototipo | `https://mystery-dot-decoder.lovable.app/` |
-| Rutas de España | En construcción | Sin enlace hasta que se publique |
+| Mi Mejor Ruta | En línea | `https://mi-mejor-ruta.vercel.app/` |
 
 ---
 
