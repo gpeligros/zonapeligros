@@ -31,3 +31,6 @@ _borradores/
 *.local
 .env
 .env.*
+
+# Version antigua del sitio, conservada en local. No publicar.
+OLD/
