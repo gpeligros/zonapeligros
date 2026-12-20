@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZonaPeligros Tech — Consultoría en datos, BI e IA | Madrid</title>
     <meta name="description" content="Consultoría tecnológica independiente en Madrid especializada en datos, inteligencia artificial y Business Intelligence. Más de 15 años de experiencia en banca y fintech.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Roboto';font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/fonts/roboto-latin.woff2) format('woff2')}
+@font-face{font-family:'Roboto Slab';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/roboto-slab-latin.woff2) format('woff2')}
+</style>
     <link rel="icon" href="/assets/dgp-sello.svg" type="image/svg+xml">
     <link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
     <link rel="apple-touch-icon" href="/assets/favicon-180.png">
@@ -808,7 +810,7 @@
                     <h2 class="sec-titulo" style="text-align:left;margin-bottom:26px">Sobre <span class="acento">mí</span></h2>
                     <p><strong>Soy David González Peligros, analista funcional senior.</strong> He pasado más de quince años en banca y sistemas críticos haciendo de puente entre quien tiene el problema de negocio y quien escribe el código.
                     <p>Coordiné el ciclo de vida de cambios sobre plataformas de pagos en <strong>Redsys</strong>, donde un despliegue mal evaluado se nota en toda España. Después, siete años en <strong>Santander</strong>: análisis de procesos financieros, cuadros de mando ejecutivos en Power BI y trabajo funcional sobre confirming y factoring.</p>
-                    <p>Ahora aplico esa experiencia como consultor independiente, sumándole analítica de datos e inteligencia artificial. También <strong>formo a equipos</strong>: explicar bien algo técnico a quien no lo es resulta ser el mismo trabajo que llevo quince años haciendo entre negocio y tecnología.</p>
+                    <p>Ahora aplico esa experiencia como consultor independiente, sumándole analítica de datos e inteligencia artificial. Además participo en la transformación tecnológica de una administración local, con formación en el <strong>Esquema Nacional de Seguridad (ENS)</strong>. También <strong>formo a equipos</strong>: explicar bien algo técnico a quien no lo es resulta ser el mismo trabajo que llevo quince años haciendo entre negocio y tecnología.</p>
                     <div class="datos">
                         <div class="dato"><div class="cifra">15+</div><div class="txt">Años en banca y fintech</div></div>
                         <div class="dato"><div class="cifra">Madrid</div><div class="txt">Presencial, híbrido o remoto</div></div>
@@ -818,7 +820,7 @@
                         <span class="skill">Python</span><span class="skill">PySpark</span><span class="skill">Databricks</span>
                         <span class="skill">ETL y calidad del dato</span><span class="skill">LLMs</span><span class="skill">Next.js</span>
                         <span class="skill">Supabase</span><span class="skill">WordPress</span><span class="skill">Jira · Confluence</span>
-                        <span class="skill">ITIL</span><span class="skill">Agile</span><span class="skill">UAT</span>
+                        <span class="skill">ENS</span><span class="skill">Docker</span><span class="skill">ITIL</span><span class="skill">Agile</span><span class="skill">UAT</span>
                     </div>
                     <p style="margin-top:26px;font-size:14px;color:var(--texto-terc)">
                         Máster en IA Developer y Habilitación para la Docencia (SSCE0110), ambos en curso.
@@ -839,22 +841,22 @@
     <section id="caso" class="fondo-granate">
         <div class="wrap">
             <h2 class="sec-titulo">Un caso <span class="acento">real</span></h2>
-            <p class="sec-intro">Porque «tengo experiencia en calidad del dato» no dice nada. Esto sí.</p>
+            <p class="sec-intro">Porque «sé montar infraestructura» no dice nada. Esto sí.</p>
             <div class="caso">
-                <span class="caso-etiqueta">CALIDAD DEL DATO</span>
-                <h3>Reclasificación de un catálogo de producto con categorías corruptas</h3>
+                <span class="caso-etiqueta">INFRAESTRUCTURA Y SEGURIDAD</span>
+                <h3>Cuatro webs y su base de datos, de la nube gratuita a un servidor propio</h3>
                 <div class="caso-pasos">
                     <div class="paso">
                         <h4>EL PROBLEMA</h4>
-                        <p>En un comparador de precios de supermercados, miles de productos de un proveedor llegaban con las categorías mal asignadas. El comparador mostraba resultados sin sentido y el buscador era inservible.</p>
+                        <p>Cuatro aplicaciones web dependían de planes gratuitos en la nube con límites serios: la base de datos se pausaba tras una semana sin uso, solo admitía dos proyectos activos de tres y no hacía copias de seguridad. Pagar los planes de pago de cada servicio multiplicaba el coste.</p>
                     </div>
                     <div class="paso">
                         <h4>EL ENFOQUE</h4>
-                        <p>Analicé la estructura real de los nombres de producto para encontrar patrones aprovechables, en lugar de reclasificar a mano. Varias rondas de scripts SQL con <em>pattern matching</em>, validando el resultado de cada ronda antes de lanzar la siguiente.</p>
+                        <p>Migración por fases a un miniordenador de bajo consumo: cada web en su contenedor Docker, una única base de datos Supabase autoalojada con un esquema por aplicación, y publicación por un túnel de Cloudflare <strong>sin abrir ningún puerto del router</strong>. El panel de administración queda bloqueado desde internet.</p>
                     </div>
                     <div class="paso">
                         <h4>EL RESULTADO</h4>
-                        <p>Catálogo reclasificado sin intervención manual y con un proceso repetible: cuando el proveedor vuelva a mandar datos sucios, la corrección se relanza sola.</p>
+                        <p>Las cuatro webs en un dominio propio con HTTPS, inicio de sesión con Google y correo profesional. Copias automáticas cada noche, en local y cifradas en la nube, con una <strong>prueba de restauración superada</strong>: una copia que no se ha probado no es una copia. Coste: el dominio, unos 10 € al año.</p>
                     </div>
                 </div>
             </div>
@@ -916,22 +918,8 @@
                     <div class="proy-body">
                         <span class="estado vivo">En línea</span>
                         <h3>Mi Mejor Cesta</h3>
-                        <p>Comparador de precios de supermercados españoles. Es el proyecto del que sale el caso práctico de arriba: catálogos de miles de productos con datos sucios que hay que normalizar cada día. Next.js, Supabase y Vercel.</p>
-                        <a href="https://mi-mejor-cesta.vercel.app/" class="ver" target="_blank" rel="noopener">Ver proyecto &rarr;</a>
-                    </div>
-                </div>
-                <div class="proy-card">
-                    <div class="proy-img">
-                        <picture>
-                            <source srcset="assets/proyecto-point2point.webp" type="image/webp">
-                            <img src="assets/proyecto-point2point.jpg" alt="Point2Point: une los puntos y descubre la figura, un oso dibujado con puntos numerados" width="1200" height="630" loading="lazy">
-                        </picture>
-                    </div>
-                    <div class="proy-body">
-                        <span class="estado vivo">Prototipo</span>
-                        <h3>Point2Point</h3>
-                        <p>Juego educativo de unir puntos numerados para revelar una figura. Prototipo funcional montado para validar la mecánica antes de construir la versión definitiva.</p>
-                        <a href="https://mystery-dot-decoder.lovable.app/" class="ver" target="_blank" rel="noopener">Probar el prototipo &rarr;</a>
+                        <p>Comparador de precios de supermercados españoles. Catálogos de miles de productos con datos sucios que hay que normalizar cada día. React, Supabase e IA de Anthropic, en servidor propio.</p>
+                        <a href="https://cesta.zonapeligros.com/" class="ver" target="_blank" rel="noopener">Ver proyecto &rarr;</a>
                     </div>
                 </div>
                 <div class="proy-card">
@@ -945,7 +933,35 @@
                         <span class="estado vivo">En línea</span>
                         <h3>Mi Mejor Ruta</h3>
                         <p>Portal de rutas de senderismo, bici, moto y 4x4. Cada ruta con ficha técnica, mapa interactivo y perfil de elevación. Next.js, Supabase y Leaflet; sigo migrando el archivo de más de 1.200 rutas desde WordPress.</p>
-                        <a href="https://mi-mejor-ruta.vercel.app/" class="ver" target="_blank" rel="noopener">Ver proyecto &rarr;</a>
+                        <a href="https://ruta.zonapeligros.com/" class="ver" target="_blank" rel="noopener">Ver proyecto &rarr;</a>
+                    </div>
+                </div>
+                <div class="proy-card">
+                    <div class="proy-img">
+                        <picture>
+                            <source srcset="assets/proyecto-mi-aula.webp" type="image/webp">
+                            <img src="assets/proyecto-mi-aula.jpg" alt="Mi Aula de Oposiciones: plataforma para preparar oposiciones de informática" width="1200" height="630" loading="lazy">
+                        </picture>
+                    </div>
+                    <div class="proy-body">
+                        <span class="estado vivo">Beta</span>
+                        <h3>Mi Aula de Oposiciones</h3>
+                        <p>Plataforma para preparar oposiciones de informática: temario hecho a partir de fuentes oficiales, tests que explican el porqué de cada respuesta y cuadernos en PDF. Aquí junto mis dos oficios, la tecnología y la docencia. React y Vite.</p>
+                        <a href="https://aula.zonapeligros.com/" class="ver" target="_blank" rel="noopener">Ver proyecto &rarr;</a>
+                    </div>
+                </div>
+                <div class="proy-card">
+                    <div class="proy-img">
+                        <picture>
+                            <source srcset="assets/proyecto-point2point.webp" type="image/webp">
+                            <img src="assets/proyecto-point2point.jpg" alt="Point2Point: une los puntos y descubre la figura, un oso dibujado con puntos numerados" width="1200" height="630" loading="lazy">
+                        </picture>
+                    </div>
+                    <div class="proy-body">
+                        <span class="estado obra">En desarrollo</span>
+                        <h3>Point2Point</h3>
+                        <p>Juego educativo de unir puntos numerados para revelar una figura. Ya validé la mecánica con un prototipo; ahora estoy construyendo la versión definitiva.</p>
+                        <span class="ver-off">Próximamente</span>
                     </div>
                 </div>
             </div>
@@ -991,7 +1007,7 @@
         <div class="wrap">
             <div class="redes">
                 <a href="https://www.linkedin.com/in/gpeligros" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
-                <a href="mailto:gpeligros@gmail.com" aria-label="Correo">@</a>
+                <a href="mailto:contacto@zonapeligros.com" aria-label="Correo">@</a>
             </div>
             <p>ZonaPeligros Tech — Consultoría en datos, BI e IA · Madrid</p>
             <div class="legal-links">

@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, follow">
 <title>Política de privacidad — ZonaPeligros Tech</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Roboto';font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/fonts/roboto-latin.woff2) format('woff2')}
+@font-face{font-family:'Roboto Slab';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/roboto-slab-latin.woff2) format('woff2')}
+</style>
 <style>
 :root{--rojo:#ff0000;--negro:#000;--gris-oscuro:#1a1919;--texto-sec:#a0a0a0;--texto-terc:#646464;--borde:#373737}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -44,66 +46,82 @@ footer{border-top:1px solid var(--borde);padding:30px 0;text-align:center;color:
 
 <main><div class="wrap">
   <h1>Política de privacidad</h1>
-  <p class="fecha">Última actualización: 3 de agosto de 2026</p>
-
-  <p>Esta política explica qué datos personales se recogen a través de este sitio web, para qué se usan y qué derechos tienes sobre ellos. Está redactada conforme al Reglamento General de Protección de Datos (Reglamento UE 2016/679, «RGPD») y a la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales.</p>
+  <p class="fecha">Última actualización: 20 de diciembre de 2026</p>
+  <p>Esta política explica qué datos personales se recogen en <strong>zonapeligros.com</strong> y en sus aplicaciones (<strong>Mi Mejor Cesta</strong>, <strong>Mi Mejor Ruta</strong> y <strong>Mi Aula de Oposiciones</strong>), para qué se usan y qué derechos tienes sobre ellos. Está redactada conforme al Reglamento General de Protección de Datos (Reglamento UE 2016/679, «RGPD») y a la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales.</p>
 
   <h2>1. Quién es el responsable del tratamiento</h2>
   <table>
     <tr><th>Responsable</th><td>David González Peligros</td></tr>
     <tr><th>Nombre comercial</th><td>ZonaPeligros Tech</td></tr>
     <tr><th>Actividad</th><td>Consultoría tecnológica en datos, Business Intelligence e inteligencia artificial</td></tr>
-    <tr><th>Correo de contacto</th><td><a href="mailto:gpeligros@gmail.com">gpeligros@gmail.com</a></td></tr>
-    <tr><th>Sitio web</th><td>zonapeligros.com</td></tr>
+    <tr><th>Correo de contacto</th><td><a href="mailto:contacto@zonapeligros.com">contacto@zonapeligros.com</a></td></tr>
+    <tr><th>Sitios web</th><td>zonapeligros.com, cesta.zonapeligros.com, ruta.zonapeligros.com y aula.zonapeligros.com</td></tr>
   </table>
 
-  <h2>2. Qué datos se recogen</h2>
-  <p>Únicamente los que introduces de forma voluntaria en el formulario de contacto:</p>
-  <ul>
-    <li><strong>Nombre</strong> — para poder dirigirme a ti.</li>
-    <li><strong>Correo electrónico</strong> — para poder responderte.</li>
-    <li><strong>Tipo de necesidad</strong> — la opción que selecciones en el desplegable.</li>
-    <li><strong>Mensaje</strong> — el contenido que escribas, si escribes alguno.</li>
-  </ul>
-  <p>No se recogen datos de forma automática. Este sitio <strong>no utiliza cookies</strong> de análisis, de publicidad ni de seguimiento, y <strong>no incorpora herramientas de analítica web</strong>. Tampoco se elaboran perfiles ni se toman decisiones automatizadas sobre ti.</p>
+  <h2>2. Qué datos se recogen y para qué</h2>
+  <p><strong>En zonapeligros.com</strong>, solo los que escribes de forma voluntaria en el formulario de contacto: nombre, correo electrónico, tipo de necesidad y mensaje. Se usan con una única finalidad: responder a tu consulta. No se usan para enviarte publicidad ni para suscribirte a ningún boletín.</p>
+  <p><strong>En las aplicaciones</strong>, según la que uses:</p>
+  <table>
+    <tr><th>Mi Mejor Cesta</th><td>Si creas una cuenta: tu correo electrónico (y una contraseña, que se guarda cifrada) o, si entras con Google, el correo, el nombre y la foto de tu cuenta de Google. Además, lo que guardes en la aplicación: listas de la compra, cestas, menús, listas compartidas e historial de compras. Si hablas con el asistente CESTITA, el texto de tus mensajes. Todo ello para que la aplicación funcione y puedas ver tus datos desde cualquier dispositivo.</td></tr>
+    <tr><th>Mi Mejor Ruta</th><td>No necesita cuenta. Para mostrar los mapas, tu navegador descarga las imágenes del mapa de OpenStreetMap, que recibe tu dirección IP.</td></tr>
+    <tr><th>Mi Aula de Oposiciones</th><td>Si creas una cuenta: tu correo electrónico (y una contraseña, que se guarda cifrada) o, si entras con Google, el correo, el nombre y la foto de tu cuenta de Google. También se guarda la fecha en la que aceptaste esta política. Por ahora no se guarda tu progreso ni tus respuestas a los tests. Se usan para que puedas entrar y descargar el material.</td></tr>
+  </table>
+  <p><strong>Inicio de sesión con Google.</strong> Si eliges «Entrar con Google», Google nos facilita solo tu nombre, tu correo electrónico y tu foto de perfil, y únicamente para identificarte en la aplicación. No accedemos a tus contactos, a tu correo, a tus archivos ni a ningún otro dato de tu cuenta de Google, ni los compartimos con nadie.</p>
+  <p><strong>Datos técnicos.</strong> Al visitar cualquiera de estos sitios, Cloudflare (que los protege y los sirve) trata tu dirección IP y datos técnicos de la conexión para entregar las páginas y frenar ataques. Puede elaborar estadísticas de visitas <strong>agregadas y sin cookies</strong>, que no permiten identificarte.</p>
+  <p>No se elaboran perfiles ni se toman decisiones automatizadas sobre ti, y tus datos <strong>nunca se venden</strong> ni se ceden a anunciantes.</p>
 
-  <h2>3. Para qué se usan</h2>
-  <p>Con una única finalidad: <strong>atender y responder a tu consulta</strong>. Tus datos no se usan para enviarte comunicaciones comerciales, ni para suscribirte a ningún boletín, ni para ninguna finalidad distinta de la que motivó tu mensaje.</p>
+  <h2>3. Cookies</h2>
+  <p>zonapeligros.com, Mi Mejor Ruta y Mi Aula de Oposiciones <strong>no usan cookies</strong> de análisis, publicidad ni seguimiento. Mi Aula de Oposiciones solo guarda en tu navegador lo técnico imprescindible: tu sesión, el tema claro u oscuro y tu elección sobre las cookies. Las letras de la web se sirven desde nuestro propio servidor, sin llamar a Google.</p>
+  <p>Mi Mejor Cesta usa las cookies técnicas imprescindibles para mantener tu sesión iniciada y, <strong>solo si las aceptas</strong> en el aviso de cookies, cookies analíticas de Google Analytics para saber qué partes de la aplicación se usan más. Puedes retirar ese consentimiento cuando quieras.</p>
 
   <h2>4. Base legal</h2>
-  <p>El tratamiento se basa en tu <strong>consentimiento expreso</strong> (artículo 6.1.a del RGPD), que prestas al marcar la casilla de aceptación antes de enviar el formulario. Puedes retirarlo en cualquier momento escribiendo a la dirección de contacto, sin que ello afecte a la licitud del tratamiento anterior a su retirada.</p>
+  <ul>
+    <li><strong>Formulario de contacto y cookies analíticas:</strong> tu consentimiento (artículo 6.1.a del RGPD), que puedes retirar en cualquier momento sin que afecte a lo tratado antes.</li>
+    <li><strong>Cuenta y uso de las aplicaciones:</strong> la ejecución del servicio que pides al registrarte (artículo 6.1.b del RGPD).</li>
+    <li><strong>Datos técnicos y seguridad:</strong> el interés legítimo en que los sitios funcionen y estén protegidos (artículo 6.1.f del RGPD).</li>
+  </ul>
 
-  <h2>5. Cuánto tiempo se conservan</h2>
-  <p>Tus datos se conservan durante el tiempo necesario para atender tu consulta y, después, durante un máximo de <strong>doce meses</strong>, por si retomas el contacto sobre el mismo asunto. Transcurrido ese plazo se eliminan. Si prefieres que se borren antes, basta con que lo pidas.</p>
+  <h2>5. Dónde se guardan y cuánto tiempo</h2>
+  <p>Las webs y la base de datos de las aplicaciones están en un <strong>servidor propio del responsable, en España</strong>. Las copias de seguridad se guardan cifradas.</p>
+  <ul>
+    <li><strong>Mensajes del formulario:</strong> el tiempo necesario para atender tu consulta y, después, un máximo de doce meses.</li>
+    <li><strong>Cuentas de las aplicaciones:</strong> mientras la cuenta esté activa. Si pides borrarla, se eliminan tus datos en un plazo máximo de 30 días, salvo los que la ley obligue a conservar.</li>
+    <li><strong>Cookies analíticas de Mi Mejor Cesta:</strong> hasta 24 meses.</li>
+  </ul>
 
-  <h2>6. A quién se comunican</h2>
-  <p><strong>No se ceden datos a terceros</strong> ni se realizan transferencias internacionales, salvo las estrictamente necesarias para que la web funcione. Los siguientes proveedores actúan como encargados del tratamiento:</p>
+  <h2>6. Proveedores que tratan datos por cuenta nuestra</h2>
   <table>
-    <tr><th>Web3Forms</th><td>Procesa el envío del formulario y lo reenvía por correo electrónico. Actúa como encargado del tratamiento.</td></tr>
-    <tr><th>Vercel Inc.</th><td>Aloja este sitio web. Trata los datos técnicos necesarios para servir las páginas.</td></tr>
-    <tr><th>Google (Gmail)</th><td>Proveedor del buzón donde se reciben y conservan los mensajes.</td></tr>
+    <tr><th>Cloudflare, Inc.</th><td>Protege y sirve todos los sitios y gestiona el correo de @zonapeligros.com.</td></tr>
+    <tr><th>Google (Gmail)</th><td>Buzón donde se reciben los mensajes del formulario y del correo de contacto.</td></tr>
+    <tr><th>Google (inicio de sesión)</th><td>Solo si eliges «Entrar con Google».</td></tr>
+    <tr><th>Google Analytics</th><td>Solo en Mi Mejor Cesta y solo si aceptas las cookies analíticas.</td></tr>
+    <tr><th>Web3Forms</th><td>Procesa el envío del formulario de contacto y lo reenvía por correo.</td></tr>
+    <tr><th>Anthropic, PBC</th><td>Solo en Mi Mejor Cesta, cuando escribes al asistente CESTITA, para generar la respuesta.</td></tr>
+    <tr><th>OpenStreetMap Foundation</th><td>Sirve las imágenes de los mapas de Mi Mejor Ruta.</td></tr>
   </table>
-  <p>Algunos de estos proveedores están radicados fuera del Espacio Económico Europeo. En ese caso, las transferencias se amparan en las cláusulas contractuales tipo aprobadas por la Comisión Europea o en un marco de adecuación equivalente.</p>
+  <p>Algunos de estos proveedores están fuera del Espacio Económico Europeo. En ese caso, las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo aprobadas por la Comisión Europea.</p>
 
   <h2>7. Qué derechos tienes</h2>
-  <p>Puedes ejercer en cualquier momento los siguientes derechos:</p>
   <ul>
-    <li><strong>Acceso</strong> — saber qué datos tuyos se están tratando.</li>
-    <li><strong>Rectificación</strong> — corregir datos inexactos.</li>
-    <li><strong>Supresión</strong> — pedir que se eliminen.</li>
-    <li><strong>Limitación</strong> — pedir que se restrinja su tratamiento.</li>
-    <li><strong>Oposición</strong> — oponerte al tratamiento.</li>
-    <li><strong>Portabilidad</strong> — recibirlos en un formato estructurado y de uso común.</li>
-    <li><strong>Retirada del consentimiento</strong> — en cualquier momento y sin justificación.</li>
+    <li><strong>Acceso</strong>: saber qué datos tuyos se tratan.</li>
+    <li><strong>Rectificación</strong>: corregir datos inexactos.</li>
+    <li><strong>Supresión</strong>: pedir que se borren, incluida tu cuenta completa.</li>
+    <li><strong>Limitación</strong>: pedir que se restrinja su tratamiento.</li>
+    <li><strong>Oposición</strong>: oponerte al tratamiento.</li>
+    <li><strong>Portabilidad</strong>: recibirlos en un formato estructurado y de uso común.</li>
+    <li><strong>Retirada del consentimiento</strong>: en cualquier momento y sin justificación.</li>
   </ul>
-  <p>Para ejercerlos, escribe a <a href="mailto:gpeligros@gmail.com">gpeligros@gmail.com</a> indicando qué derecho quieres ejercer. Se te responderá en el plazo máximo de un mes.</p>
-  <p>Si consideras que tus datos no se han tratado correctamente, puedes presentar una reclamación ante la <strong>Agencia Española de Protección de Datos</strong> (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>), autoridad de control competente en España.</p>
+  <p>Para ejercerlos, o para <strong>borrar tu cuenta</strong> de cualquiera de las aplicaciones, escribe a <a href="mailto:contacto@zonapeligros.com">contacto@zonapeligros.com</a> desde el correo de tu cuenta, indicando la aplicación y lo que pides. Se te responderá en el plazo máximo de un mes. Si entraste con Google, también puedes quitar el acceso desde la página de seguridad de tu cuenta de Google.</p>
+  <p>Si consideras que tus datos no se han tratado correctamente, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>).</p>
 
   <h2>8. Seguridad</h2>
-  <p>Se aplican medidas técnicas y organizativas razonables para proteger tus datos frente a pérdida, uso indebido o acceso no autorizado. El sitio se sirve íntegramente mediante conexión cifrada (HTTPS).</p>
+  <p>Todos los sitios se sirven solo por conexión cifrada (HTTPS). Las contraseñas se guardan cifradas, el panel de administración de la base de datos no es accesible desde internet y se hacen copias de seguridad diarias y cifradas, con pruebas de restauración.</p>
 
-  <h2>9. Cambios en esta política</h2>
-  <p>Esta política puede actualizarse para adaptarse a cambios legales o al funcionamiento del sitio. La fecha de la última actualización figura al principio del documento.</p>
+  <h2>9. Menores de edad</h2>
+  <p>Las aplicaciones no están dirigidas a menores de 14 años. Si crees que un menor nos ha facilitado datos sin permiso, escríbenos y los borraremos.</p>
+
+  <h2>10. Cambios en esta política</h2>
+  <p>Esta política puede actualizarse para adaptarse a cambios legales o al funcionamiento de los sitios. La fecha de la última actualización figura al principio del documento.</p>
 </div></main>
 
 <footer><div class="wrap">
