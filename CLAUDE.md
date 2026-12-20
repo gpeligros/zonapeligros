@@ -43,7 +43,7 @@ zonapeligros/
 ├── privacidad.html     Obligatorio por el RGPD (hay formulario)
 ├── assets/
 │   ├── foto-david.jpg                        Retrato, 450x600, 68 KB
-│   └── cv-david-gonzalez-peligros-2026.pdf   CV descargable
+│   └── cv-david-gonzalez-peligros-2027.pdf   CV descargable
 ├── CLAUDE.md
 └── .gitignore
 ```
